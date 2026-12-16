@@ -1,0 +1,5 @@
+{
+  "name": "Data Notebook",
+  "description": "Jupyter notebook that cleans sample scores and charts the result.",
+  "environment": "ml"
+}
